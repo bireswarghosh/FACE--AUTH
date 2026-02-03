@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 School Attendance System</h1>
+        
+        <div class="main-content">
+            <div class="camera-section">
+                <video id="video" autoplay muted></video>
+                <canvas id="canvas"></canvas>
+                <button id="startBtn">Start Camera</button>
+            </div>
+
+            <div class="info-section">
+                <div class="status-box">
+                    <h3>Status</h3>
+                    <p id="status">Camera off</p>
+                </div>
+
+                <div class="attendance-box">
+                    <h3>✅ Present (Today)</h3>
+                    <div id="attendanceList"></div>
+                </div>
+
+                <div class="attendance-box">
+                    <h3>❌ Absent (Today)</h3>
+                    <div id="absentList"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="register-section">
+            <h3>Register New Student</h3>
+            <input type="text" id="studentName" placeholder="Student Name">
+            <input type="text" id="studentId" placeholder="Student ID">
+            <button id="registerBtn">Capture & Register</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
